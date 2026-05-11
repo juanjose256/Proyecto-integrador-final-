@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - GasParts</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Gas<span>Parts</span></div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="servicios.html">SERVICIOS</a></li>
+            <li><a href="productos.html" class="active">PRODUCTOS</a></li>
+            <li><a href="contactos.html">CONTACTOS</a></li>
+            <li><a href="carrito.html" id="cart-nav-link">CARRITO <span id="cart-badge" class="cart-badge" style="display:none;">0</span></a></li>
+        </ul>
+    </nav>
+<section class="page-title">
+        <h1>Catalogo de Productos</h1>
+        <a href="carrito.html" class="cta-button" style="margin-left:20px;padding:12px 30px;" onclick="openPopup('confirm-cart'); return false;">Ver Carrito</a>
+    </section>
+
+    <section class="products-container">
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/gnv.jpeg');"></div>
+                <div class="product-info">
+                    <div class="product-category">Conversion GNV</div>
+                    <div class="product-name">Kit de Conversion GNV</div>
+                    <div class="product-description">Kit completo para conversion a gas natural vehicular. Incluye reducer, riel, inyectores y ECU.</div>
+                    <div class="product-price">$8,500 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="1" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/glp.jpeg');"></div>
+                <div class="product-info">
+                    <div class="product-category">Conversion GLP</div>
+                    <div class="product-name">Kit de Conversion GLP</div>
+                    <div class="product-description">Sistema completo para conversion a gas LP. Ideal para camionetas y vehiculos ligeros.</div>
+                    <div class="product-price">$7,200 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="2" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/media.webp');"></div>
+                <div class="product-info">
+                    <div class="product-category">Reguladores</div>
+                    <div class="product-name">Regulador de Presion GPL</div>
+                    <div class="product-description">Regulador de alta calidad para gas LP. Presion estable y duracion prolongada.</div>
+                    <div class="product-price">$2,800 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="3" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/tanqueG.jpg');"></div>
+                <div class="product-info">
+                    <div class="product-category">Tanques</div>
+                    <div class="product-name">Tanque Toroidal GLP 60L</div>
+                    <div class="product-description">Tanque de almacenamiento de gas LP tipo toroidal. Capacidad 60 litros para van.</div>
+                    <div class="product-price">$12,500 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="4" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/multivalvula.webp');"></div>
+                <div class="product-info">
+                    <div class="product-category">Valvulas</div>
+                    <div class="product-name">Multivalvula para Tanque</div>
+                    <div class="product-description">Multivalvula de llenado, salida de gas y salida de vapores. Compatible con tanques toroidales.</div>
+                    <div class="product-price">$1,850 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="5" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/InyectorGLP.webp');"></div>
+                <div class="product-info">
+                    <div class="product-category">Inyectores</div>
+                    <div class="product-name">Juego de Inyectores GPL</div>
+                    <div class="product-description">Juego de 4 inyectores de alta precision para sistemas de gas. Response rapida.</div>
+                    <div class="product-price">$3,200 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="6" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/filtro.jpg');"></div>
+                <div class="product-info">
+                    <div class="product-category">Filtros</div>
+                    <div class="product-name">Filtro de Gasolina/Gas</div>
+                    <div class="product-description">Filtro de linea de combustible dual. Compatible con gasolina y gas natural.</div>
+                    <div class="product-price">$650 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="7" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/control.webp');"></div>
+                <div class="product-info">
+                    <div class="product-category">Electronica</div>
+                    <div class="product-name">ECU de Control GPL</div>
+                    <div class="product-description">Unidad de control electronico para sistemas GLP. Programable y con diagnistico.</div>
+                    <div class="product-price">$4,500 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="8" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/mangueras.jpg');"></div>
+                <div class="product-info">
+                    <div class="product-category">Conexiones</div>
+                    <div class="product-name">Kit de Conexiones y Mangueras</div>
+                    <div class="product-description">Juego completo de mangueras de alta presion, conexiones y adaptadores.</div>
+                    <div class="product-price">$1,200 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="9" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('IMEGENES/selector.webp');"></div>
+                <div class="product-info">
+                    <div class="product-category">Switch</div>
+                    <div class="product-name">Selector Gasolina/Gas</div>
+                    <div class="product-description">Switch selector de combustible con indicador LED. Instalacion en tablero.</div>
+                    <div class="product-price">$890 <span class="product-stock">Disponible</span></div>
+                    <button class="submit-button add-to-cart" data-id="10" style="padding:10px 20px;font-size:14px;margin-top:10px;">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 GasParts - Refaccionaria de Equipos de Gas para Camionetas</p>
+    </footer>
+
+    <div id="popup-overlay" class="popup-overlay" onclick="closePopup()"></div>
+    <div id="popup-modal" class="popup-modal"></div>
+
+    <script src="js/javaS.js"></script>
+</body>
+</html>

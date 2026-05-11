@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentarios - GasParts</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Gas<span>Parts</span></div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="servicios.html">SERVICIOS</a></li>
+            <li><a href="productos.html">PRODUCTOS</a></li>
+            <li><a href="comentarios.html" class="active">COMENTARIOS</a></li>
+            <li><a href="carrito.html">CARRITO <span id="cart-badge" class="cart-badge" style="display:none;">0</span></a></li>
+        </ul>
+    </nav>
+
+    <section class="page-title">
+        <h1>Opiniones de Nuestros Clientes</h1>
+    </section>
+
+    <section class="rating-summary">
+        <div class="rating-overview">
+            <div class="rating-score">
+                <span id="avg-rating">0.0</span>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+            <div class="rating-info">
+                <p>Calificacion promedio</p>
+                <span id="rating-count">0</span> opiniones
+            </div>
+        </div>
+    </section>
+
+    <section class="comments-container">
+        <h2 style="color: #ff7a18; margin-bottom: 20px;">Deja tu Opinion</h2>
+        <form class="comment-form" onsubmit="submitComment(event)">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" name="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label>Correo Electronico</label>
+                    <input type="email" name="email" required placeholder="tu@email.com">
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Calificacion</label>
+                <select name="rating" required>
+                    <option value="">Selecciona una calificacion</option>
+                    <option value="5">★★★★★ Excelente</option>
+                    <option value="4">★★★★☆ Muy Bueno</option>
+                    <option value="3">★★★☆☆ Bueno</option>
+                    <option value="2">★★☆☆☆ Regular</option>
+                    <option value="1">★☆☆☆☆ Malo</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Comentario</label>
+                <textarea name="comment" rows="5" required placeholder="Cuentanos tu experiencia..."></textarea>
+            </div>
+            <button type="submit" class="submit-button">Publicar Comentario</button>
+        </form>
+    </section>
+
+    <section class="comments-section">
+        <h2 style="color: #ff7a18; margin-bottom: 20px;">Comentarios Recientes</h2>
+        <div id="comments-container"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GasParts - Refaccionaria de Equipos de Gas para Camionetas</p>
+    </footer>
+
+    <script src="js/javaS.js"></script>
+</body>
+</html>

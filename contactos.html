@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - GasParts</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Gas<span>Parts</span></div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="servicios.html">SERVICIOS</a></li>
+            <li><a href="productos.html">PRODUCTOS</a></li>
+            <li><a href="comentarios.html">COMENTARIOS</a></li>
+            <li><a href="carrito.html">CARRITO <span id="cart-badge" class="cart-badge" style="display:none;">0</span></a></li>
+        </ul>
+    </nav>
+    <section class="page-title">
+        <h1>Contactanos</h1>
+    </section>
+    <section class="contact-container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Informacion de Contacto</h2>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h3>Direccion</h3>
+                        <p>Calle Alamo #207<br>Ciudad Mante, CP. 89800</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Telefono</h3>
+                        <p>(+52) 831-115-9553</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-details">
+                        <h3>Correo Electronico</h3>
+                        <p>juanaguadosanjuan@gmail.com<br>ventas@gasparts.com.mx</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div class="contact-details">
+                        <h3>Horario de Atencion</h3>
+                        <p>Lunes a Viernes: 9:00am - 19:00pm<br>Sabado: 9:00am - 15:00pm</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h2>Envia un Mensaje</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electronico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Telefono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+        <div class="map-container">
+<div class="map-placeholder">
+                <div class="map-container">
+  <div class="map-placeholder">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d920.0060785528246!2d-98.97116403040843!3d22.727337635684755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8678b8604f6aeecb%3A0x9421f6eb9c857c32!2sAlamo%20211%2C%20Altavista%20I%2C%2089880%20Cdad.%20Mante%2C%20Tamps.!5e0!3m2!1ses-419!2smx!4v1778176576209!5m2!1ses-419!2smx" 
+      width="600" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <div id="popup-overlay" class="popup-overlay" onclick="closePopup()"></div>
+    <div id="popup-modal" class="popup-modal"></div>
+
+    <footer>
+        <p>&copy; 2026 GasParts - Refaccionaria de Equipos de Gas para Camionetas</p>
+    </footer>
+</body>
+</html>

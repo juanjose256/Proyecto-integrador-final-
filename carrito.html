@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - GasParts</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Gas<span>Parts</span></div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="servicios.html">SERVICIOS</a></li>
+            <li><a href="productos.html">PRODUCTOS</a></li>
+            <li><a href="comentarios.html">COMENTARIOS</a></li>
+            <li><a href="carrito.html" class="active">CARRITO <span id="cart-badge" class="cart-badge" style="display:none;">0</span></a></li>
+        </ul>
+    </nav>
+
+    <section class="page-title">
+        <h1>Tu Carrito de Compras</h1>
+    </section>
+
+    <section class="cart-container">
+        <div id="cart-items">
+            <div id="cart-items-list"></div>
+            <div id="cart-summary" class="cart-summary">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cart-total" class="cart-final-total">$0</span>
+                </div>
+                
+                <!-- Botones de Pago -->
+                <div class="payment-section">
+                    <h3 style="color:#0f172a;margin-bottom:15px;">Metodo de Pago</h3>
+                    <div class="payment-methods">
+                        <button class="payment-btn" onclick="openPayment('tarjeta')">
+                            <span>💳</span>
+                            <span>Tarjeta de Credito/Debito</span>
+                        </button>
+                        <button class="payment-btn" onclick="openPayment('spei')">
+                            <span>🏦</span>
+                            <span>Transferencia SPEI</span>
+                        </button>
+                        <button class="payment-btn" onclick="openPayment('efectivo')">
+                            <span>💵</span>
+                            <span>Pago en Efectivo / Tienda</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Seccion WhatsApp -->
+                <div class="whatsapp-section">
+                    <h3 style="color:#0f172a;margin-bottom:15px;">¿Tienes Dudas?</h3>
+                    <p style="color:#64748b;margin-bottom:15px;font-size:14px;">
+                        Contactanos por WhatsApp para cualquier pregunta sobre tu pedido o productos:
+                    </p>
+                    <a href="https://wa.me/528311159553?text=Hola! Tengo una duda sobre mi carrito de GasParts" 
+                       target="_blank" 
+                       class="whatsapp-btn">
+                        <span>💬</span>
+                        <span>Mandar mensaje por WhatsApp</span>
+                        <span style="font-size:14px;opacity:0.8;">(831) 111-5953</span>
+                    </a>
+                </div>
+
+                <div class="cart-actions">
+                    <button class="btn-secondary" onclick="window.location.href='productos.html'">Seguir Comprando</button>
+                    <button class="submit-button" onclick="openPopup('confirm-cart')">Confirmar Pedido</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="cart-empty" class="cart-empty">
+            <div class="empty-cart-icon">🛒</div>
+            <h3>Tu carrito esta vacio</h3>
+            <p>Aun no has agregado productos. Visita nuestro catalogo para encontrar lo que necesitas.</p>
+            <button class="submit-button" onclick="window.location.href='productos.html'">Ver Productos</button>
+            
+            <!-- WhatsApp en carrito vacio -->
+            <div class="whatsapp-section-empty" style="margin-top:30px;padding-top:20px;border-top:1px solid #e2e8f0;">
+                <p style="color:#64748b;margin-bottom:15px;">¿Necesitas ayuda para elegir?</p>
+                <a href="https://wa.me/528311159553?text=Hola! Necesito ayuda para elegir productos de GasParts" 
+                   target="_blank" 
+                   class="whatsapp-btn" style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;">
+                    <span style="font-size:24px;">💬</span>
+                    <span style="font-weight:600;color:#25D366;">Mandar WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GasParts - Refaccionaria de Equipos de Gas para Camionetas</p>
+    </footer>
+
+    <div id="popup-overlay" class="popup-overlay" onclick="closePopup()"></div>
+    <div id="popup-modal" class="popup-modal"></div>
+
+    <script src="js/javaS.js"></script>
+</body>
+</html>
